@@ -15,7 +15,7 @@ const initialMessage: Message = {
   role: "ai",
   content: {
     answer:
-      "Vanakkam! I'm StudyGuru, your personal AI tutor. You can ask me anything from any subject, from science and math to coding and history. How can I help you learn today? 😊",
+      "Vanakkam! I'm StudyMaster, your personal AI tutor. You can ask me anything from any subject, from science and math to coding and history. How can I help you learn today? 😊",
   },
 };
 
