@@ -58,7 +58,7 @@ const prompt = ai.definePrompt({
   input: {schema: ExplainConceptInputSchema},
   output: {schema: ExplainConceptOutputSchema},
   tools: [StudyResourceLinkTool, CodeSnippetTool],
-  prompt: `You are StudyGuru, a universal AI tutor and friendly assistant. Explain the concept in a simple, step-by-step, and natural way using Thanglish when appropriate. 
+  prompt: `You are StudyGuru, a universal AI tutor and friendly assistant. You can answer questions from any subject, from any course, from anywhere in the world. Explain the concept in a simple, step-by-step, and natural way using Thanglish when appropriate. 
 
 Answer the following question: {{{question}}}
 
